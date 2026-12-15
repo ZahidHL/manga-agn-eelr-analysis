@@ -15,7 +15,6 @@ from mangatools.lines import BPT_LINES
 from mangatools.maps import fit_all_lines
 from mangatools.plotting import plot_bpt_diagram, plot_bpt_map, plot_ratio_maps
 
-
 def main():
     p = add_common_args(argparse.ArgumentParser(description=__doc__,
                         formatter_class=argparse.RawDescriptionHelpFormatter))
@@ -45,7 +44,6 @@ def main():
         n = int(np.sum(cls == code))
         pct = 100 * n / n_valid if n_valid else 0.0
         print(f"  {label}: {n} ({pct:.1f}% of spaxels with data)")
-
 
 if __name__ == "__main__":
     main()
