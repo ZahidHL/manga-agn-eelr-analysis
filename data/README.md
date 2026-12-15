@@ -10,7 +10,7 @@ Download the `LOGCUBE` of each object from SDSS DR17:
 https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/<PLATE>/stack/manga-<PLATE>-<IFU>-LOGCUBE.fits.gz
 ```
 
-For example, plate `8615`, IFU `3701`:
+For example, plate-IFU `8615-3701`:
 `.../v3_1_1/8615/stack/manga-8615-3701-LOGCUBE.fits.gz`.
 You can keep the `.gz` extension; just make the file name match the one in `configs/*.yaml`.
 
