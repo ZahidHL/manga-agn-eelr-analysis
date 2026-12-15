@@ -10,16 +10,11 @@ Download the `LOGCUBE` of each object from SDSS DR17:
 https://magrathea.sdss.org/marvin/
 ```
 
-For example, plate-IFU `8615-3701`:
-`.../v3_1_1/8615/stack/manga-8615-3701-LOGCUBE.fits.gz`.
-You can keep the `.gz` extension; just make the file name match the one in `configs/*.yaml`.
+Just make the file name match the one in `configs/*.yaml`.
 
 ## Decomposed cubes
 
-`<name>_EELR.fits` (host galaxy + extended emission-line region) and `<name>_QSO.fits`
-(AGN/quasar component) are products of the AGN/host spectral decomposition. They must have
-shape `(n_wavelength, ny, nx)` with the **same wavelength grid and spatial shape** as the LOGCUBE,
-and the data in the primary HDU.
+`<name>_EELR.fits` (host galaxy + extended emission-line region) and `<name>_QSO.fits` (AGN/quasar component) are products of the AGN/host spectral decomposition. They must have shape `(n_wavelength, ny, nx)` with the **same wavelength grid and spatial shape** as the LOGCUBE, and the data in the primary HDU.
 
 ## Expected layout
 
@@ -28,6 +23,4 @@ data/
 ├── manga-8615-3701-LOGCUBE.fits
 ├── manga-8615-3701_EELR.fits
 ├── manga-8615-3701_QSO.fits
-├── manga-11863-3703-LOGCUBE.fits
-└── manga-11863-3703_EELR.fits
 ```
