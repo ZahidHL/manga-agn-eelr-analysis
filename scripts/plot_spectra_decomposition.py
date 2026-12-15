@@ -18,7 +18,6 @@ from mangatools.io import (get_spectrum, load_config, load_manga_cube,
 HA_RANGE = (6500, 6650)
 HB_RANGE = (4800, 5050)
 
-
 def zoom_panel(ax, wave, spectra, rng, title):
     for spec, color, label in spectra:
         ax.plot(wave, spec, color=color, lw=0.8, label=label)
@@ -30,7 +29,6 @@ def zoom_panel(ax, wave, spectra, rng, title):
     sel = (wave >= rng[0]) & (wave <= rng[1])
     ymax = max(np.nanmax(s[sel]) for s, _, _ in spectra)
     ax.set_ylim(0, ymax * 1.15 if ymax > 0 else 1)
-
 
 def main():
     p = add_common_args(argparse.ArgumentParser(description=__doc__,
@@ -79,7 +77,6 @@ def main():
     print(f"saved {path}")
     if args.show:
         plt.show()
-
 
 if __name__ == "__main__":
     main()
