@@ -12,7 +12,6 @@ from mangatools.lines import MAP_LINES
 from mangatools.maps import fit_all_lines
 from mangatools.plotting import plot_line_maps
 
-
 def main():
     p = add_common_args(argparse.ArgumentParser(description=__doc__,
                         formatter_class=argparse.RawDescriptionHelpFormatter))
@@ -26,7 +25,6 @@ def main():
     results = fit_all_lines(cube, wave, MAP_LINES, robust=False, n_jobs=args.n_jobs)
     plot_line_maps(results, "Host galaxy", args.outdir,
                    prefix=f"{cfg['name']}_host", show=args.show)
-
 
 if __name__ == "__main__":
     main()
