@@ -1,0 +1,5 @@
+name: manga-11863-3703
+z: 0.04218
+manga_file: manga-11863-3703-LOGCUBE.fits
+host_file: manga-11863-3703_EELR.fits
+# agn_file: manga-11863-3703_QSO.fits      # only needed for plot_spectra_decomposition.py

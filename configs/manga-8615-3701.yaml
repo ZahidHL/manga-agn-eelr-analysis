@@ -1,0 +1,6 @@
+# Object configuration. Paths are relative to `data_dir` (default: ./data)
+name: manga-8615-3701
+z: 0.06179544
+manga_file: manga-8615-3701-LOGCUBE.fits   # original MaNGA LOGCUBE
+host_file: manga-8615-3701_EELR.fits       # host galaxy + EELR cube (your decomposition)
+agn_file: manga-8615-3701_QSO.fits         # AGN (QSO) cube (your decomposition)
