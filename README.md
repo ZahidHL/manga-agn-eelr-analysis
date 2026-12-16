@@ -37,7 +37,7 @@ Starting from an original MaNGA datacube and its AGN/host spectral decomposition
 ## Installation
 
 ```bash
-git clone https://github.com/<your-user>/manga-agn-eelr-analysis.git
+git clone https://github.com/ZahidHL/manga-agn-eelr-analysis.git
 cd manga-agn-eelr-analysis
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -e .
