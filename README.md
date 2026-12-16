@@ -30,8 +30,7 @@ Starting from an original MaNGA datacube and its AGN/host spectral decomposition
 │   └── run_bpt.py
 ├── configs/               # one YAML per object (redshift, file names)
 ├── data/                  # FITS files go here (not tracked by git) - see data/README.md
-├── outputs/               # generated figures (not tracked by git)
-└── docs/images/           # example figures for this README
+└── images/           # example figures for this README
 ```
 
 ## Installation
@@ -66,14 +65,28 @@ agn_file: manga-8615-3701_QSO.fits
 ```bash
 # Original vs host vs AGN spectrum of a spaxel (default: image centre)
 python scripts/plot_spectra_decomposition.py --config configs/manga-8615-3701.yaml --x 20 --y 18
+```
+<p align="center">
+  <img src="images/s.png" alt="Original vs host vs AGN spectrum of a spaxel (default: image centre)" width="400">
+</p>
 
+```bash
 # Line maps from the original cube / from the host (EELR) cube
 python scripts/map_original_cube.py --config configs/manga-8615-3701.yaml --n-jobs -1
 python scripts/map_host_galaxy.py   --config configs/manga-8615-3701.yaml --n-jobs -1
+```
+<p align="center">
+  <img src="images/o_ha.png" alt=" map from the original cube" width="400">
+  <img src="images/h_ha.png" alt=" map from the host (EELR) cube" width="400">
+</p>
 
+```bash
 # Spatially resolved BPT diagram of the host cube
 python scripts/run_bpt.py --config configs/manga-8615-3701.yaml --n-jobs -1 --min-sn 3
 ```
+<p align="center">
+  <img src="images/bpt_h.png" alt="BPT diagram of the host cube" width="400">
+</p>
 
 Common options: `--data-dir`, `--outdir` (default `outputs/`), `--show` (display figures), `--n-jobs` (`-1` = all cores).
 Figures are saved as PNG in `outputs/`.
