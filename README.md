@@ -67,7 +67,7 @@ agn_file: manga-8615-3701_QSO.fits
 python scripts/plot_spectra_decomposition.py --config configs/manga-8615-3701.yaml --x 20 --y 18
 ```
 <p align="center">
-  <img src="images/s.png" alt="Original vs host vs AGN spectrum of a spaxel (default: image centre)" width="400">
+  <img src="images/s.png" alt="Original vs host vs AGN spectrum of a spaxel (default: image centre)" width="600">
 </p>
 
 ```bash
@@ -85,7 +85,7 @@ python scripts/map_host_galaxy.py   --config configs/manga-8615-3701.yaml --n-jo
 python scripts/run_bpt.py --config configs/manga-8615-3701.yaml --n-jobs -1 --min-sn 3
 ```
 <p align="center">
-  <img src="images/bpt_h.png" alt="BPT diagram of the host cube" width="400">
+  <img src="images/bpt_h.png" alt="BPT diagram of the host cube" width="600">
 </p>
 
 Common options: `--data-dir`, `--outdir` (default `outputs/`), `--show` (display figures), `--n-jobs` (`-1` = all cores).
