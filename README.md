@@ -8,10 +8,9 @@ Starting from an original MaNGA datacube and its AGN/host spectral decomposition
 - fits **Hα, Hβ, [O III] λ5007 and [N II] λ6583** spaxel by spaxel and builds **flux, velocity, velocity-dispersion and S/N maps**,
 - builds a **spatially resolved BPT diagram** and classifies each spaxel as star-forming, composite or AGN.
 
-<!-- After running the scripts, copy a few figures to docs/images/ and show them here, e.g.:
-![Hα maps](docs/images/manga-11863-3703_host_Ha_flux_velocity.png)
-![BPT](docs/images/manga-8615-3701_bpt_map.png)
--->
+<p align="center">
+  <img src="images/I.png" alt="MaNGA 8615-3701" width="600">
+</p>
 
 ## Repository structure
 
