@@ -7,7 +7,7 @@ FITS files are **not** tracked by git (see `.gitignore`). Put them in this folde
 Download the `LOGCUBE` of each object from SDSS DR17:
 
 ```
-https://magrathea.sdss.org/marvin/
+https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/<PLATE>/stack/manga-<PLATE>-<IFU>-LOGCUBE.fits.gz
 ```
 
 Just make the file name match the one in `configs/*.yaml`.
