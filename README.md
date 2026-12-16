@@ -9,7 +9,7 @@ Starting from an original MaNGA datacube and its AGN/host spectral decomposition
 - builds a **spatially resolved BPT diagram** and classifies each spaxel as star-forming, composite or AGN.
 
 <p align="center">
-  <img src="images/I.png" alt="MaNGA 8615-3701" width="600">
+  <img src="images/I.png" alt="MaNGA 8615-3701" width="200">
 </p>
 
 ## Repository structure
