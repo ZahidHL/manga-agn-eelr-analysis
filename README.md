@@ -68,8 +68,8 @@ agn_file: manga-8615-3701_QSO.fits
 python scripts/plot_spectra_decomposition.py --config configs/manga-8615-3701.yaml --x 20 --y 18
 
 # Line maps from the original cube / from the host (EELR) cube
-python scripts/map_original_cube.py --config configs/manga-11863-3703.yaml --n-jobs -1
-python scripts/map_host_galaxy.py   --config configs/manga-11863-3703.yaml --n-jobs -1
+python scripts/map_original_cube.py --config configs/manga-8615-3701.yaml --n-jobs -1
+python scripts/map_host_galaxy.py   --config configs/manga-8615-3701.yaml --n-jobs -1
 
 # Spatially resolved BPT diagram of the host cube
 python scripts/run_bpt.py --config configs/manga-8615-3701.yaml --n-jobs -1 --min-sn 3
